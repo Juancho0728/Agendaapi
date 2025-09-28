@@ -1,0 +1,17 @@
+[
+    {
+        "idpersonas" : 1,
+        "identificacion" : "123456789",
+        "nombre" : "Pepito Perez",
+        "telefono" : "3005821569",
+        "correo" : "pepito@gmail.com"
+    },
+    {
+         "idpersonas" : 2,
+        "identificacion" : "123456781",
+        "nombre" : "Fulanito Prez",
+        "telefono" : "3005821565",
+        "correo" : "fulanito@gmail.com"
+    }
+
+]
